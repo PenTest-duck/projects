@@ -1,0 +1,3 @@
+[submodule "mailbox/o1bridge-mailbox"]
+	path = mailbox/o1bridge-mailbox
+	url = https://github.com/PenTest-duck/o1bridge-mailbox.git
